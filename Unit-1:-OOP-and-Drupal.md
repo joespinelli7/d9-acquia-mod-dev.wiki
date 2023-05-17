@@ -6,4 +6,4 @@ This section will cover OOP concepts you should be competent in to develop for D
 - Function is "Method".
 - Variable is "Property".
 
-**Classes: **
+****Classes:
