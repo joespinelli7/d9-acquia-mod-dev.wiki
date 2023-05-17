@@ -13,4 +13,5 @@ This section will cover OOP concepts you should be competent in to develop for D
 Instantiation occurs with the keyword `new`
 `$my_object = new Class();`, when you instantiate an instance of a class, you get an object
 - Ex. create a Zoo program
+
 **Dragon Class:**
