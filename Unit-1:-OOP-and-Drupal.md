@@ -13,5 +13,9 @@ This section will cover OOP concepts you should be competent in to develop for D
 Instantiation occurs with the keyword `new`
 `$my_object = new Class();`, when you instantiate an instance of a class, you get an object
 - Ex. create a Zoo program
+
 **Dragon Class:**
+- Properties: local data. Color, size, numberOfLimbs, age, type
+- Methods: local functions. burnThings(), eat(), fly()
+<img width="947" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/7ecca4a7-b3b1-4902-9630-294a3e308a85">
 
