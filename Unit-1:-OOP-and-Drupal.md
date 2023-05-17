@@ -24,3 +24,9 @@ Instantiation occurs with the keyword `new`
 - Lines 12-18: the methods
 - Scenario where you have to add another animal such as a Penguin, you can't create a Penguin object from the Dragon class b/c although they may have similarities properties such as age and size, many of the actions a Dragon can perform cannot be done by a Penguin.
 - This helps us conceptualize what classes we need and how they'll interact, it's up to the developer to define how objects interact with each other.
+
+### Extending a Class and Inheritance:
+- Inheritance prevents code duplication (same code being written more than once).
+- Child class extends Parent class.
+<img width="500" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/5731fc4e-e1e4-42b8-944f-8ca68cb0ac3e">
+- From diagram above, you can see how Dragon and Penguin class inherit properties and methods from parent Animal class and extend it by adding properties and methods specific to their objects.
