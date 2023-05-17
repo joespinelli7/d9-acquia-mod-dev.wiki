@@ -17,5 +17,5 @@ Instantiation occurs with the keyword `new`
 **Dragon Class:**
 - Properties: local data. Color, size, numberOfLimbs, age, type
 - Methods: local functions. burnThings(), eat(), fly()
-<img width="500" style="display: block; margin-left: auto; margin-right: auto;" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/7ecca4a7-b3b1-4902-9630-294a3e308a85">
+<img width="600" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/7ecca4a7-b3b1-4902-9630-294a3e308a85">
 
