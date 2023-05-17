@@ -19,5 +19,7 @@ Instantiation occurs with the keyword `new`
 - Methods: local functions. `burnThings()`, `eat()`, `fly()`
 <img width="500" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/7ecca4a7-b3b1-4902-9630-294a3e308a85">
 - Line 3: begins Dragon class definition
-Lines 6-9: declare properties of our Dragons
-Lines 12-18: 
+- Lines 6-9: declare properties
+- Lines 12-18: the methods
+- Scenario where you have to add another animal such as a Penguin, you can't create a Penguin object from the Dragon class b/c although they may have similarities properties such as age and size, many of the actions a Dragon can perform cannot be done by a Penguin.
+- This helps us conceptualize what classes we need and how they'll interact, it's up to the developer to define how objects interact with each other.
