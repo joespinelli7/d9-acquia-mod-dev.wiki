@@ -57,7 +57,7 @@ Article: https://www.geeksforgeeks.org/what-are-magic-methods-and-how-to-use-the
 - Ex: `__construct()`. Used to do something upon creation (instantiation) of an object of a class, usually set a value to a property.
 
 **Namespaces:**
-An abstract concept and a way to encapsulate items (meaning the bundling of data with the methods that operate on that data).
+An abstract concept and a way to encapsulate items. In short, files of same name can exist as long as they're in diff. directories.
 - E.g. directories and files as namespaces. Two README.md files can exist in diff. directories but cannot in the same directory.
 - Drupal code is namespaced by the module name.
 - `use` keyword: import functionality of other namespace.
