@@ -3,6 +3,7 @@ Welcome to the d9-acquia-mod-dev wiki! This will be used to breakdown the learni
 ## Unit 1: Fundamental Concepts
 - Section 1: [The Drupal Framework](https://github.com/joespinelli7/d9-acquia-mod-dev/wiki/Unit-1:-The-Drupal-Framework)
 - Section 2: [OOP and Drupal](https://github.com/joespinelli7/d9-acquia-mod-dev/wiki/Unit-1:-OOP-and-Drupal)
+- Section 3: [Symfony and Drupal](https://github.com/joespinelli7/d9-acquia-mod-dev/wiki/Unit-1:-Symfony-and-Drupal)
 
 
 ## Unit 2: Our first module
