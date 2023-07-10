@@ -35,3 +35,10 @@ Instantiation occurs with the keyword `new`
 
 ### Other OOP concepts:
 **Access Modifiers:**
+Access from the point of view of other code outside the class.
+- Public
+Access: outside or inside the class. Ex. Penguin class can access any public methods or properties from Dragon class.
+- Private:
+Access: only from inside the class
+- Protected:
+Access: subclasses or inside the class
