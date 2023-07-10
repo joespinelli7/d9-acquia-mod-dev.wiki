@@ -54,10 +54,10 @@ Work w/ Properties and Methods within the class itself.
 Article: https://www.geeksforgeeks.org/what-are-magic-methods-and-how-to-use-them-in-php/
 - Called automatically, no need to call them.
 - Names always start w/ two underscores __
-- Ex: `__construct()`. Used to do something upon creation (instantiation) of an object of a class, usually set a value to a property
+- Ex: `__construct()`. Used to do something upon creation (instantiation) of an object of a class, usually set a value to a property.
 
 **Namespaces:**
 An abstract concept and a way to encapsulate items (meaning the bundling of data with the methods that operate on that data).
 - E.g. directories and files as namespaces. Two README.md files can exist in diff. directories but cannot in the same directory.
 - Drupal code is namespaced by the module name.
-- `use` keyword: import functionality of other namespace
+- `use` keyword: import functionality of other namespace.
