@@ -42,3 +42,8 @@ Access: outside or inside the class. Ex. Penguin class can access any public met
 Access: only from inside the class
 - Protected:
 Access: subclasses or inside the class
+
+**$this keyword:*
+Work w/ Properties and Methods within the class itself.
+- Ex:
+<img width="500" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/ac0cdc6b-a887-4bf4-b8d7-ce30f4a69358">
