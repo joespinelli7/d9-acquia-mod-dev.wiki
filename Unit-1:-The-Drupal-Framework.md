@@ -9,6 +9,6 @@
 
 ### About contrib modules:
 - Download through Drupal.org.
-- Not backwards compatible (can't use module built for D9 on D7)./
+- Not backwards compatible (can't use module built for D9 on D7).
 - Community attempts to limit "similar modules".
 - Forking of modules is frowned upon.
