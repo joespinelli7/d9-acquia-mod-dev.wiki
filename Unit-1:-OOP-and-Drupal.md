@@ -32,3 +32,6 @@ Instantiation occurs with the keyword `new`
 
 - From diagram above, you can see how Dragon and Penguin class inherit properties and methods from parent Animal class and extend it by adding properties and methods specific to their objects.
 - Paused at 7:00
+
+### Other OOP concepts:
+**Access Modifiers:**
