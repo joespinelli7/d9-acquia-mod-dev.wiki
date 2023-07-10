@@ -43,7 +43,7 @@ Access: only from inside the class
 - Protected:
 Access: subclasses or inside the class
 
-**$this keyword:*
+**`$this` keyword:**
 Work w/ Properties and Methods within the class itself.
 - Ex, in Dragon class needing to refer to a property to use properties value for a method:
 <img width="500" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/ac0cdc6b-a887-4bf4-b8d7-ce30f4a69358">
@@ -52,4 +52,4 @@ Work w/ Properties and Methods within the class itself.
 Article: https://www.geeksforgeeks.org/what-are-magic-methods-and-how-to-use-them-in-php/
 - Called automatically, no need to call them.
 - Names always start w/ two underscores __
-- Ex: __construct(). Used to do something upon creation of an object of a class, usually set a value to a property
+- Ex: `__construct()`. Used to do something upon creation of an object of a class, usually set a value to a property
