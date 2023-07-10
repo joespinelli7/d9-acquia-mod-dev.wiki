@@ -52,6 +52,4 @@ Work w/ Properties and Methods within the class itself.
 Article: https://www.geeksforgeeks.org/what-are-magic-methods-and-how-to-use-them-in-php/
 - Called automatically, no need to call them.
 - Names always start w/ two underscores __
-- Ex: __construct()
-Used to do something upon creation of an object of the class
-Usually set a value to a property
+- Ex: __construct(). Used to do something upon creation of an object of the class, usually set a value to a property
