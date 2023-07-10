@@ -33,7 +33,7 @@ Instantiation occurs with the keyword `new`
 - From diagram above, you can see how Dragon and Penguin class inherit properties and methods from parent Animal class and extend it by adding properties and methods specific to their objects.
 
 **Difference between Extending and Implementing another class:**
-- `implements` means you are using the elements of the interface in your class while `extends` means that you are creating a subclass of the base class you are extending. You can only extend one class in your child class but you can implement as many interfaces as you'd like. 
+- `implements` means you are using the elements of the interface in your class while `extends` means that you are creating a subclass of the base class you are extending. You can only extend one class in your child class but you can implement as many interfaces as you'd like. Implementing is using the functionality of a class but not creating its own subclass.
 
 ### Other OOP concepts:
 **Access Modifiers:**
