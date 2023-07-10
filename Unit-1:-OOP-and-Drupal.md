@@ -31,8 +31,9 @@ Instantiation occurs with the keyword `new`
 <img width="500" alt="image" src="https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/5731fc4e-e1e4-42b8-944f-8ca68cb0ac3e">
 
 - From diagram above, you can see how Dragon and Penguin class inherit properties and methods from parent Animal class and extend it by adding properties and methods specific to their objects.
-**Difference between Extending and Implementing another class:**
 
+**Difference between Extending and Implementing another class:**
+- `implements` means you are using the elements of the interface in your class while `extends` means that you are creating a subclass of the base class you are extending. You can only extend one class in your child class but you can implement as many interfaces as you'd like. 
 
 ### Other OOP concepts:
 **Access Modifiers:**
