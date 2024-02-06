@@ -19,10 +19,10 @@ Drupal 8+ integrates Symfony components, including HttpFoundation, to manage its
 - Together
 When a request is made to a Drupal site:
 
-* Routing: The request is first interpreted by Drupal's routing system.
-* Symfony Components: Under the hood, Symfony components take over to manage the request through its lifecycle, leveraging events, the HttpKernel, and other components.
-* Drupal-Specific Logic: Throughout this process, Drupal-specific logic and hooks might be invoked to alter or extend the request handling as needed.
-* Response Generation: Finally, the response is generated and sent back to the client, possibly going through Drupal's rendering system for theming and presentation.
+1. Routing: The request is first interpreted by Drupal's routing system.
+2. Symfony Components: Under the hood, Symfony components take over to manage the request through its lifecycle, leveraging events, the HttpKernel, and other components.
+3. Drupal-Specific Logic: Throughout this process, Drupal-specific logic and hooks might be invoked to alter or extend the request handling as needed.
+4. Response Generation: Finally, the response is generated and sent back to the client, possibly going through Drupal's rendering system for theming and presentation.
 This integration allows Drupal to benefit from Symfony's robust, flexible architecture for HTTP communication, while still providing the content management features and extensibility Drupal is known for.
 
 ### Symfony PHP Framework
