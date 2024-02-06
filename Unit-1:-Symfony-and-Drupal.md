@@ -1,3 +1,23 @@
+### Symfony PHP Framework
+- PHP Framework (MVC). Based on Components, Symfony is a full-stack framework.
+
+### Why Drupal chose Synfomy
+- Symfony provides tool/components for many common and reoccurring tasks on every web project.
+
+### Important Components
+- What are Components?
+Decoupled and Reusable PHP libraries, each component has it's own git repo.
+A few used by Drupal are DependencyInjection, EventDispatcher, HttpFoundation, HttpKernel, Routing and Yaml
+- Examining HttpFoundation, HttpKernel, and Routing:
+HttpFoundation: OOP approach to communicating with HTTP, this component removes burden of talking HTTP.
+![image](https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/9a053314-c2fc-45fc-9d6e-9ea99dc8cff8)
+*Breakdown of image below*
+1. Any updates today? My browser (client sending **request** for info to Drupal.org server)
+2. Server prepares the page's HTML (Drupal.org server **receives** request and **Kernel** then **Controller** handle it)
+3. Here's the HTML of what I've got (**Controller** processes the request and returns a **response**)
+
+### HTTP Response-Request communication flow
+
 ### Symfony and Drupal HTTP Request-Response Flow Explained
 The HTTP request-response flow is a fundamental web communication protocol where a client (like a web browser) sends a request to a server, and the server responds. This is the backbone of web interactions, including those in Symfony and Drupal.
 
@@ -24,11 +44,3 @@ When a request is made to a Drupal site:
 3. Drupal-Specific Logic: Throughout this process, Drupal-specific logic and hooks might be invoked to alter or extend the request handling as needed.
 4. Response Generation: Finally, the response is generated and sent back to the client, possibly going through Drupal's rendering system for theming and presentation.
 This integration allows Drupal to benefit from Symfony's robust, flexible architecture for HTTP communication, while still providing the content management features and extensibility Drupal is known for.
-
-### Symfony PHP Framework
-
-
-### Why Drupal chose Synfomy
-
-
-### Important Components
