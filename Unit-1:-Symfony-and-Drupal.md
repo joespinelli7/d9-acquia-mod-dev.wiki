@@ -23,7 +23,7 @@ Goal of web application is to try and understand each client request and return 
 Code that interprets the request info and returns a response.
 HttpKernel and Routing components help with this process.
 
-### Symfony and Drupal HTTP Request-Response Flow Explained
+### ChatGPT Symfony and Drupal HTTP Request-Response Flow Explained
 **The HTTP request-response flow is a fundamental web communication process that drives all communication across the web**, where a client (like a web browser) sends a request to a server, and the server responds. This is the backbone of web interactions, including those in Symfony and Drupal.
 
 - Symfony's Role
