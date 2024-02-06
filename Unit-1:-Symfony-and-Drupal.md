@@ -32,6 +32,3 @@ This integration allows Drupal to benefit from Symfony's robust, flexible archit
 
 
 ### Important Components
-
-
-## HTTP Response-Request communication flow
