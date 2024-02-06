@@ -12,14 +12,19 @@ A few used by Drupal are DependencyInjection, EventDispatcher, HttpFoundation, H
 HttpFoundation: OOP approach to communicating with HTTP, this component removes burden of talking HTTP.
 ![image](https://github.com/joespinelli7/d9-acquia-mod-dev/assets/42076766/9a053314-c2fc-45fc-9d6e-9ea99dc8cff8)
 *Breakdown of image below*
-1. Any updates today? My browser (client sending **request** for info to Drupal.org server)
+1. Any updates today? My browser (client) sends a **request** for info to Drupal.org server. GET method is a HTTP request.
 2. Server prepares the page's HTML (Drupal.org server **receives** request and **Kernel** then **Controller** handle it)
-3. Here's the HTML of what I've got (**Controller** processes the request and returns a **response**)
+3. Here's the HTML of what I've got (**Controller** processes the request and returns a **response**). Server returns appropriate response object back to client based off request method client sent to server. The response/status codes communicate the overall outcome of the request back to the client (codes in 200 range indicate request was successful, 300's indicate further action needed to complete request, 400's indicate request contains bad syntax or request can't be fulfilled such as 404 page not found or 403 access denied, 500's indicate server error). 
 
 ### HTTP Response-Request communication flow
+- Most simplified important fact to understand about web applications:
+Goal of web application is to try and understand each client request and return appropriate response. **Understand request, return response**.
+- Processing the Request:
+Code that interprets the request info and returns a response.
+HttpKernel and Routing components help with this process.
 
 ### Symfony and Drupal HTTP Request-Response Flow Explained
-The HTTP request-response flow is a fundamental web communication protocol where a client (like a web browser) sends a request to a server, and the server responds. This is the backbone of web interactions, including those in Symfony and Drupal.
+**The HTTP request-response flow is a fundamental web communication process that drives all communication across the web**, where a client (like a web browser) sends a request to a server, and the server responds. This is the backbone of web interactions, including those in Symfony and Drupal.
 
 - Symfony's Role
 Symfony, a set of reusable PHP components and a web application framework, handles HTTP requests and responses through its HttpFoundation component. This component abstracts request and response details, making it easier to manage HTTP communication. Here's a simplified flow in Symfony:
