@@ -1,4 +1,4 @@
-### HTTP Request-Response Flow Explained
+### Syfony and Drupal HTTP Request-Response Flow Explained
 The HTTP request-response flow is a fundamental web communication protocol where a client (like a web browser) sends a request to a server, and the server responds. This is the backbone of web interactions, including those in Symfony and Drupal.
 
 - Symfony's Role
